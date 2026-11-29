@@ -1,2 +1,2 @@
 # deepsworld-cd
-Bienvenu(e) à la Site officiel de DEEPS WORLD 
+Bienvenu(e) sur le Site officiel de DEEPS WORLD 
